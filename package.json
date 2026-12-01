@@ -1,0 +1,13 @@
+{
+  "name": "edicion-de-videos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Guía y base reproducible para agentes que crean y editan videos",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "prueba": "playwright test",
+    "grabar": "node scripts/grabar.mjs"
+  },
+  "devDependencies": { "@playwright/test": "1.65.2" }
+}

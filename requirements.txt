@@ -1,0 +1,2 @@
+# Narración opcional. El servicio necesita conexión a Internet.
+edge-tts==7.4.2

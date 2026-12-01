@@ -1,0 +1,5 @@
+[
+  { "id": "01", "capitulo": "Inicio", "texto": "En esta demostración registraremos una tarea con datos ficticios." },
+  { "id": "02", "capitulo": "Crear", "texto": "Escribe el nombre de la tarea y pulsa Guardar." },
+  { "id": "03", "capitulo": "Verificar", "texto": "Comprueba que la tarea aparezca en la lista antes de continuar." }
+]
